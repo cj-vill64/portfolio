@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<title>My Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<div id="videoModal" class="video-modal">
+    <span class="close-modal">&times;</span>
+
+    <video id="modalVideo" controls autoplay>
+        Your browser does not support the video tag.
+    </video>
+</div>
+<body>
+    <div class="lightbox" id="lightbox">
+        <span class="close" id="closeLightbox">&times;</span>
+        <img id="lightboxImg" src="" alt="Preview">
+    </div>
+
+    <nav>
+        <div class="hamburger" id="hamburger">☰</div>
+
+        <div class="sidebar" id="sidebar">
+            <div class="close-btn" id="closeBtn">&times;</div>
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certificate">Certificate</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-left">
+                <p class="intro">Hello, I'm</p>
+                <h1>Cyril John Villanueva</h1>
+
+                <h4 class="highlight">
+                    Bachelor of Science in
+                    <br class="mobile-br">
+                    Information Systems
+                </h4>
+
+                <div class="mobile-profile">
+                    <div class="profile-circle">
+                        <img src="image/MEEE.png" alt="Profile">
+                    </div>
+                </div>
+
+                <h2>Aspiring Web Developer</h2>
+                <p class="description">
+                    Passionate about web development, UI/UX design, and building modern digital experiences
+                    that create meaningful solutions.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn primary">Hire Me</a>
+                </div>
+
+                <div class="stats">
+                    <a href="#projects" class="stat-box">
+                        <h3>2</h3>
+                        <p>Projects</p>
+                    </a>
+
+                    <a href="#certificate" class="stat-box">
+                        <h3>1</h3>
+                        <p>Certificates</p>
+                    </a>
+
+                    <div class="stat-box">
+                        <h3>4</h3>
+                        <p>Years Learning</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="profile-circle">
+                    <img src="image/profile.png" alt="Profile">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
+            <p>
+                I am Cyril John Villanueva, a Bachelor of Science in Information Systems student with a strong passion
+                for web development, UI/UX design, and creating digital solutions that are both functional and visually engaging.
+                Through my academic journey, I have developed skills in programming, system design, and front-end development,
+                allowing me to build websites and projects that aim to solve real-world problems and improve user experiences.
+                       
+                My experience includes creating an Information System for a local business, working on startup prototypes,
+                and developing promotional websites that strengthened my understanding of design, structure, and user interaction.
+                I am also continuously improving my knowledge in web technologies, always eager to learn new tools and apply them
+                in meaningful ways.
+            
+                I enjoy turning ideas into polished digital experiences and hope to continue growing as a web developer by building
+                creative, responsive, and user-centered projects.
+            </p>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill-card">
+                <i class="fab fa-java"></i>
+                <h3>Java</h3>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-html5"></i>
+                <h3>HTML</h3>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-js"></i>
+                <h3>JavaScript</h3>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-wind"></i>
+                <h3>Tailwind CSS</h3>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-figma"></i>
+                <h3>Figma</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOOLS & STACK -->
+    <section id="tools">
+        <h2 class="section-title">Tools & Stack</h2>
+
+        <div class="tools-grid">
+            <div class="tool-card">
+                <i class="fab fa-html5"></i>
+                <div>
+                    <h3>HTML</h3>
+                    <p>Structure & Markup Language</p>
+                </div>
+            </div>
+
+            <div class="tool-card">
+                <i class="fab fa-css3-alt"></i>
+                <div>
+                    <h3>CSS</h3>
+                    <p>Styling & Responsive Design</p>
+                </div>
+            </div>
+
+            <div class="tool-card">
+                <i class="fab fa-js"></i>
+                <div>
+                    <h3>JavaScript</h3>
+                    <p>Interactive Web Development</p>
+                </div>
+            </div>
+
+            <div class="tool-card">
+                <i class="fab fa-react"></i>
+                <div>
+                    <h3>React.js</h3>
+                    <p>Frontend UI Library</p>
+                </div>
+            </div>
+
+            <div class="tool-card">
+                <i class="fab fa-php"></i>
+                <div>
+                    <h3>PHP</h3>
+                    <p>Server-Side Development</p>
+                </div>
+            </div>
+
+            <div class="tool-card">
+                <i class="fas fa-wind"></i>
+                <div>
+                    <h3>Tailwind CSS</h3>
+                    <p>Utility First CSS Framework</p>
+                </div>
+            </div>
+
+            <div class="tool-card">
+                <i class="fab fa-java"></i>
+                <div>
+                    <h3>Java</h3>
+                    <p>Object-Oriented Programming</p>
+                </div>
+            </div>
+
+            <div class="tool-card">
+                <i class="fab fa-node-js"></i>
+                <div>
+                    <h3>Node.js</h3>
+                    <p>JavaScript Runtime Environment</p>
+                </div>
+            </div>
+
+            <div class="tool-card">
+                <i class="fab fa-github"></i>
+                <div>
+                    <h3>GitHub</h3>
+                    <p>Version Control Platform</p>
+                </div>
+            </div>
+
+            <div class="tool-card">
+                <i class="fab fa-figma"></i>
+                <div>
+                    <h3>Figma</h3>
+                    <p>UI/UX Design Tool</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="grid">
+            <div class="card">
+                <img src="image/project1.png" alt="Web Ordering System">
+                <div class="card-content">
+                    <h3>Web Based Ordering System</h3>
+                    <button class="view-btn" onclick="openProject('https://petrepublik.shop/')">
+                        View Project
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="image/entreppromotionalweb.png" alt="Promotional Website">
+                <div class="card-content">
+                    <h3>Promotional Website</h3>
+                    <button class="view-btn" onclick="openProject('https://wellnessteleconsultapp.framer.website/?fbclid=IwY2xjawSTUKdleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAEwAAEeo2SmeFW7K7BgCJFvKSgXguCoanBTbcpC0aP1ct_quLiy9UyV2ppfsIj9LPI_aem_clH2IcFBm18TrBg6_8-9eQ')">
+                        View Project
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certificate">
+        <h2 class="section-title">Certificates</h2>
+
+        <div class="grid">
+            <div class="card">
+                <img src="image/cert.jpg" alt="Certificate">
+                <div class="card-content">
+                    <h3>Certificate of Participation</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Get In Touch</h2>
+                <p class="contact-subtitle">I'd like to hear from you!</p>
+                <p>
+                    If you have any inquiries or just want to say hi,
+                    feel free to send me a message.
+                </p>
+
+                <div class="contact-details">
+                    <p>📧 cyriljohnvillanueva278@gmail.com</p>
+                    <p>📱 +63 967 906 7335</p>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://www.facebook.com/cyriljohntrajera.1918" target="_blank" class="social-btn">
+                        <i class="fab fa-facebook-f"></i>
+                        <span>Facebook</span>
+                    </a>
+
+                    <a href="https:/www.instagram.com/https_seiji/" target="_blank" class="social-btn">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/cyril-john-villanueva-27aaa5311/" target="_blank" class="social-btn">
+                        <i class="fab fa-linkedin-in"></i>
+                        <span>LinkedIn</span>
+                    </a>
+
+                    <a href="https://github.com/cj-vill64" target="_blank" class="social-btn">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <form>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label>First Name</label>
+                            <input type="text">
+                        </div>
+
+                        <div class="input-group">
+                            <label>Last Name</label>
+                            <input type="text">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Message</label>
+                        <textarea rows="6"></textarea>
+                    </div>
+
+                    <button type="submit" class="send-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Cyril John Villanueva | Portfolio
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
